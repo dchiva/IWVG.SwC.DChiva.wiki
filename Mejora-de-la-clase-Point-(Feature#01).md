@@ -2,7 +2,7 @@
 
 ***
 
-En cuanto a la clase Point se requiere que se amplíe su funcionalidad para permitir desplazar las coordenadas x e y la distancia que se requiera.
+En cuanto a la clase Point se requiere que se amplíe su funcionalidad para permitir desplazar las coordenadas "x" e "y" la distancia que se requiera.
 
 Para ampliar la funcionalidad se ha definido el método movePoint(xDistance, yDistance), que ha de implementarse y después ejecutar las pruebas unitarias para comprobar que el método funciona correctamente.
 
