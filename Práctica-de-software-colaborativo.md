@@ -27,9 +27,13 @@ En la actualidad, el proyecto consta de cuatro clases:
 * DecimalCollection, maneja una colección de valores decimales de tipo double
 * Fraction, maneja fracciones matemáticas
 
+Las mejoras ha realizar son:
+
+* Point --> Desplazar los puntos "X" e "Y". [Ir a la mejora](https://github.com/dchiva/IWVG.SwC.DChiva/wiki/Mejora-de-la-clase-Point-(Feature%2301))
+* User --> Añadir año de nacimiento del usuario y mostrar la edad. [Ir a la mejora](https://github.com/dchiva/IWVG.SwC.DChiva/wiki/Mejora-de-la-clase-User-(Feature%2303))
+* DecimalCollection --> Encontrar el mínimo elemento de la colección. [Ir a la mejora](https://github.com/dchiva/IWVG.SwC.DChiva/wiki/Mejora-de-la-clase-User-(Feature%2303))
+* Fraction --> Sumar y restar un entero con la fracción y sumar dos fracciones. [Ir a la mejora](https://github.com/dchiva/IWVG.SwC.DChiva/wiki/Mejora-de-la-clase-Fraction-(Feature%2304))
 ***
 
-### Metodología de trabajo
 
-***
 
